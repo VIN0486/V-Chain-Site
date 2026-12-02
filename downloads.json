@@ -1,6 +1,6 @@
 {
-  "sha256": "4f2317bb8167fa42eef71f51e7f8d579e68bad448c1856ff3bc8b80e0c24b922",
-  "version": "1.9.130",
+  "sha256": "8111c8e4bcaa2532bdf2d49d9cb4f76bf46d5a8af5477e51be38fb42a2f83565",
+  "version": "1.9.131",
   "contact": "",
   "wechat": "",
   "plans": [
@@ -28,11 +28,11 @@
   ],
   "mirrors": [
     {
-      "name": "下载 V链 v1.9.130",
-      "url": "https://gh-proxy.com/https://github.com/VIN0486/V-Chain-Site/releases/download/v1.9.130/vchain.exe",
+      "name": "下载 V链 v1.9.131",
+      "url": "https://gh-proxy.com/https://github.com/VIN0486/V-Chain-Site/releases/download/v1.9.131/vchain.exe",
       "note": "下载完成后先退出旧版，再打开新版。可用页面上的 SHA256 校验下载文件。"
     }
   ],
   "tip": "软件未购买代码签名证书，Windows 可能提示“未知发布者”，选择“更多信息 → 仍要运行”即可；若被杀软误报，选择“允许/信任”。下载后可对照本页下方的 SHA256 值核对文件是否被二次打包。",
-  "size": 105371247
+  "size": 105375286
 }
