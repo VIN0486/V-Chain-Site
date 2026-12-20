@@ -1,20 +1,28 @@
 {
-  "latest": "1.9.138",
+  "latest": "1.9.139",
   "min_supported": "1.0.0",
   "force": false,
-  "published": "2026-12-13",
+  "published": "2026-12-20",
   "size_mb": 100.54,
   "notes": [
-    "抖音横版封面支持从作品所属的精选分类查找，按作品编号匹配，并保留平台提供的图片尺寸。",
-    "下载队列新增「补横版封面」入口。复制含目标作品的抖音精选页后，可匹配下载目录里的旧视频并补存封面。",
-    "修复百家号批量下载丢失竖版封面的问题。支持直接粘贴百家号和百度作者主页链接，按作品编号保存独立竖版原图。",
-    "横版原图的获取取决于抖音页面是否提供该作品的横版封面。"
+    "抖音下载视频时，横版和竖版封面统一保存为 JPG。",
+    "补存的横版封面同样保存为 JPG。转换保留图片尺寸，原本就是 JPG 的封面直接保存。"
   ],
   "download_url": "https://vin0486.github.io/V-Chain-Site/#download",
-  "direct_url": "https://gh-proxy.com/https://github.com/VIN0486/V-Chain-Site/releases/download/v1.9.138/vchain.exe",
-  "sha256": "a9bc157db1057785b1cc389e6d3254c9f54b29cc9b68b45313ade4a17a4a28bd",
+  "direct_url": "https://gh-proxy.com/https://github.com/VIN0486/V-Chain-Site/releases/download/v1.9.139/vchain.exe",
+  "sha256": "daf26042c0a161c0b9cbdb7dd626b6880870dee10fcb19e1b8932d9556be401a",
   "site_url": "https://vin0486.github.io/V-Chain-Site/",
   "history": [
+    {
+      "version": "1.9.138",
+      "date": "2026-12-13",
+      "notes": [
+        "抖音横版封面支持从作品所属的精选分类查找，按作品编号匹配，并保留平台提供的图片尺寸。",
+        "下载队列新增「补横版封面」入口。复制含目标作品的抖音精选页后，可匹配下载目录里的旧视频并补存封面。",
+        "修复百家号批量下载丢失竖版封面的问题。支持直接粘贴百家号和百度作者主页链接，按作品编号保存独立竖版原图。",
+        "横版原图的获取取决于抖音页面是否提供该作品的横版封面。"
+      ]
+    },
     {
       "version": "1.9.131",
       "date": "2026-12-02",
