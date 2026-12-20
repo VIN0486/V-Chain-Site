@@ -28,9 +28,14 @@
   ],
   "mirrors": [
     {
-      "name": "下载 V链 v1.9.139",
-      "url": "https://gh-proxy.com/https://github.com/VIN0486/V-Chain-Site/releases/download/v1.9.139/vchain.exe",
-      "note": "下载完成后先退出旧版，再打开新版。可用页面上的 SHA256 校验下载文件。"
+      "name": "推荐下载 V链 v1.9.139",
+      "url": "https://fastgit.cc/https://github.com/VIN0486/V-Chain-Site/releases/download/v1.9.139/vchain.exe",
+      "note": "FastGit 镜像。下载中断时，可在浏览器下载列表中点「继续」。"
+    },
+    {
+      "name": "备用下载 V链 v1.9.139",
+      "url": "https://hub.ddayh.com/https://github.com/VIN0486/V-Chain-Site/releases/download/v1.9.139/vchain.exe",
+      "note": "备用镜像。推荐线路较慢时可换用此线路，也支持断点续传。"
     }
   ],
   "tip": "软件未购买代码签名证书，Windows 可能提示“未知发布者”，选择“更多信息 → 仍要运行”即可；若被杀软误报，选择“允许/信任”。下载后可对照本页下方的 SHA256 值核对文件是否被二次打包。",
